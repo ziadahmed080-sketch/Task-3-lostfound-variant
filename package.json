@@ -7,7 +7,7 @@
   ],
   "scripts": {
     "install:all": "npm --workspaces install",
-    "dev": "concurrently -n server,client -c blue,magenta \"npm:dev --workspace server\" \"npm:dev --workspace client\""
+    "dev": "node init && concurrently -n server,client -c blue,magenta \"npm:dev --workspace server\" \"npm:dev --workspace client\""
   },
   "devDependencies": {
     "concurrently": "^8.2.2"
